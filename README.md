@@ -4,7 +4,7 @@
 # 🤖 FaceFade: Real-Time Face Blurring with YOLOv8
 BlurGuard is an advanced Python tool capable of deterministically detecting and obfuscating faces in the real-time video stream through the YOLOv8 face detection model integrated with OpenCV. It is a tool that offers enhanced security and privacy by permitting real-time face detection and safeguarding user privacy through Gaussian blurring dynamically. 
 
-## 🔧 Фeatures
+## 🔧 Features
 - Real-time detection of faces using `yolov8n-face-lindevs.pt`
 - Selective blurring of faces using Gaussian filter
 - Webcam video stream processing and real-time face detection
